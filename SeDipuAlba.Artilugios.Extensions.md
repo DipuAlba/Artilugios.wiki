@@ -1,3 +1,18 @@
+## `DecimalExtensions`
+
+Provides extension methods for decimal type, particularly for currency formatting.
+```csharp
+public static class SeDipuAlba.Artilugios.Extensions.DecimalExtensions
+
+```
+
+Static Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `String` | EuroCurrencyString(this `Decimal` num, `Int32` decimalNumbers = 2, `Boolean` roundDecimals = True, `Boolean` addEuroSymbol = False) | Converts a decimal number to a string formatted as Euro currency in Spanish culture. | 
+
+
 ## `ExceptionExtensions`
 
 Extensions for handling exceptions
@@ -28,7 +43,7 @@ Static Methods
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `String` | RemoveDiacritics(this `String` text) | Removes diacritics from texts. Example: "En España está un pingüino" becomes "En Espana esta un pinguino" | 
-| `String` | RemoveSymbols(this `String` txt, `String` alphabet = ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 ) | Devuelve sólo los caracteres indicados en el alfabeto | 
+| `String` | RemoveSymbols(this `String` txt, `String` alphabet = ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 ) | Remove all characters from the string that are not specified in alphabet. | 
 
 
 ## `UriExtensions`
