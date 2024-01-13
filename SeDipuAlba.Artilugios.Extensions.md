@@ -44,6 +44,7 @@ Static Methods
 | --- | --- | --- | 
 | `String` | RemoveDiacritics(this `String` text) | Removes diacritics from texts. Example: "En España está un pingüino" becomes "En Espana esta un pinguino" | 
 | `String` | RemoveSymbols(this `String` txt, `String` alphabet = ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 ) | Remove all characters from the string that are not specified in alphabet. | 
+| `String` | Truncate(this `String` value, `Int32` maxLength, `String` truncationSuffix = …) | Truncates a string to a specified maximum length and appends a truncation suffix if necessary. | 
 
 
 ## `UriExtensions`
