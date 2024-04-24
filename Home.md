@@ -6,6 +6,7 @@
 - [`Guard`](SeDipuAlba.Artilugios#guard)
 - [`HashedPassword`](SeDipuAlba.Artilugios#hashedpassword)
 - [`StringMask`](SeDipuAlba.Artilugios#stringmask)
+- [`TimeConversion`](SeDipuAlba.Artilugios#timeconversion)
 
 ## [SeDipuAlba.Artilugios.Extensions](SeDipuAlba.Artilugios.Extensions)
 

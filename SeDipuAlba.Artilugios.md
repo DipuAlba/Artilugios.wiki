@@ -63,3 +63,19 @@ Methods
 | `String` | ToString() | Returns a `System.String` that represents this instance. | 
 
 
+## `TimeConversion`
+
+Provides utility methods for converting time formats to DateTime.  Based on ScottCher code: https://stackoverflow.com/a/250400/2126607
+```csharp
+public class SeDipuAlba.Artilugios.TimeConversion
+
+```
+
+Static Methods
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `DateTime` | JavaTimeStampToDateTime(`Double` javaTimeStamp) | Converts a Java timestamp to a DateTime object. | 
+| `DateTime` | UnixTimeStampToDateTime(`Double` unixTimeStamp) | Converts a Unix timestamp to a DateTime object. | 
+
+
